@@ -1,0 +1,2 @@
+Estimated key length: 12
+Estimated key: CRYPTOGRAPHY
